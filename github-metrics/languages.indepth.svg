@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 71.6mb of code in 8857 edited files across 535 commits</small>
+                <small>estimation from 72mb of code in 8931 edited files across 552 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="392.6454675749956" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="392.6454675749956" y="0" width="45.35329247621285" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="437.9987600512085" y="0" width="13.90330765594913" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="451.9020677071576" y="0" width="8.097932292842396" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="392.53489692800076" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="392.53489692800076" y="0" width="45.136766802925145" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="437.6716637309259" y="0" width="13.836930489336378" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="451.50859422026224" y="0" width="8.491405779737708" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,8 +37,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>1.39m lines</div>
-                                <div>44.7 MB</div>
+                                <div>1.40m lines</div>
+                                <div>44.9 MB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -70,13 +70,13 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Kotlin
+                                Python
                             </div>
                             <small>
-                                <div>24.9k lines</div>
-                                <div>922 kB</div>
+                                <div>27.5k lines</div>
+                                <div>972 kB</div>
                             </small>
                         </div>
                     </section>
